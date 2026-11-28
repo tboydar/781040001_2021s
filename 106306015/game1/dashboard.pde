@@ -3,7 +3,7 @@ void dashboard() {
   fill(255);
   text(score, 10, 50);
   if(len < 0){
-    text("GAMOVER!", getX("GAMEOVER!"),height/2);
+    text("GAMEOVER!", getX("GAMEOVER!"),height/2);
   }
 }
 float getX(String text) {

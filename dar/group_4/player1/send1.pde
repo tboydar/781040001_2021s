@@ -1,6 +1,6 @@
 
 void sendToCloud() {
-  PostRequest post = new PostRequest("https://nccu202105.caerus.life/31log.php"); //make new POST request object directed to local server on port 8080
+  PostRequest post = new PostRequest("https://nccu202105.caerus.life/31log.php"); //make a new POST request object for the remote endpoint
 
   post.addHeader("Content-Type", "application/x-www-form-urlencoded");
 

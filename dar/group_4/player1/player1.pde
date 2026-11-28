@@ -1,7 +1,6 @@
 import http.requests.*;
 
 //  nccu202105.caerus.life/
-// [REMOVED]
 IntList  id_key; //  1-6
 FloatList  id_time;  //  0 -  ......
 StringList data = new StringList();
