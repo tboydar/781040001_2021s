@@ -1,6 +1,10 @@
 
+// Upload stays disabled unless the operator supplies a trusted test endpoint.
+final String uploadEndpoint = "";
+
 void sendToCloud() {
-  PostRequest post = new PostRequest("https://nccu202105.caerus.life/31log.php"); //make a new POST request object for the remote endpoint
+  if (!uploadEndpoint.startsWith("https://")) return;
+  PostRequest post = new PostRequest(uploadEndpoint);
 
   post.addHeader("Content-Type", "application/x-www-form-urlencoded");
 
